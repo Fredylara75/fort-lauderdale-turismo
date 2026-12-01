@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fort Lauderdale - Aventura y Paracaidismo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="barra-superior">
+            <!-- Mensaje dinámico manipulado por el DOM -->
+            <p id="mensaje-bienvenida" class="saludo-dinamico"></p>
+            
+            <!-- Selector cultural de idioma -->
+            <div class="selector-idioma">
+                <label for="idioma">Idioma / Language:</label>
+                <select id="idioma">
+                    <option value="es">Español (Latam)</option>
+                    <option value="en">English (USA)</option>
+                </select>
+            </div>
+        </div>
+
+        <h1 id="titulo-principal">Vive la Adrenalina en Fort Lauderdale</h1>
+
+        <!-- Menú de navegación con desplegable -->
+        <nav class="menu-principal">
+            <ul>
+                <li><a href="#inicio" id="nav-inicio">Inicio</a></li>
+                <li class="item-desplegable" id="menu-experiencias">
+                    <a href="#experiencias" id="nav-experiencias">Experiencias ▾</a>
+                    <ul class="submenu" id="submenu-lista">
+                        <li><a href="#paracaidismo" id="sub-paracaidismo">Paracaidismo Caída Libre</a></li>
+                        <li><a href="#playas" id="sub-playas">Playas y Canales</a></li>
+                        <li><a href="#hoteles" id="sub-hoteles">Hoteles y Resorts</a></li>
+                        <li><a href="#gastronomia" id="sub-gastronomia">Gastronomía Local</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contacto" id="nav-contacto">Reservar Salto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Slider de Imágenes -->
+        <section class="contenedor-slider" aria-label="Galería de Fort Lauderdale">
+            <div class="slider">
+                <img src="img/salto1.jpg" alt="Paracaidismo en caída libre sobre Fort Lauderdale" class="slide activo">
+                <img src="img/playa2.jpg" alt="Playas soleadas de Fort Lauderdale" class="slide">
+                <img src="img/hotel3.jpg" alt="Hoteles de lujo y gastronomía frente al mar" class="slide">
+                
+                <div class="texto-slider">
+                    <h2 id="titulo-slide">Salta al vacío desde 14,000 pies de altura</h2>
+                    <p id="desc-slide">La mejor vista del océano Atlántico en caída libre.</p>
+                </div>
+
+                <!-- Controles manuales -->
+                <button class="btn-slider prev" id="btn-anterior" aria-label="Imagen anterior">&#10094;</button>
+                <button class="btn-slider next" id="btn-siguiente" aria-label="Siguiente imagen">&#10095;</button>
+            </div>
+        </section>
+
+        <!-- Aquí mantienes tus secciones anteriores de hoteles, gastronomía y turismo -->
+        <section id="paracaidismo" class="contenido">
+            <h2 id="titulo-seccion">Turismo de Aventura y Cultura</h2>
+            <p id="texto-seccion">Descubre la Venecia de América combinando la emoción extrema del paracaidismo con la relajación de nuestras playas, cultura vibrante y gastronomía internacional.</p>
+        </section>
+    </main>
+
+    <!-- Vinculación del archivo JavaScript externo (Buena práctica: al final del body) -->
+    <script src="js/app.js"></script>
+</body>
+</html>
+

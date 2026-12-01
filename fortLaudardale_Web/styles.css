@@ -1,0 +1,160 @@
+/* Estilos generales y barra superior */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+.barra-superior {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.saludo-dinamico {
+    margin: 0;
+    font-weight: bold;
+    color: #ff9900; /* Color cálido estilo Florida */
+}
+
+.encabezado h1 {
+    text-align: center;
+    color: #0055a5;
+    margin: 20px 0;
+}
+
+/* Menú de Navegación y Desplegable */
+.menu-principal {
+    background-color: #0055a5;
+}
+
+.menu-principal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu-principal li {
+    position: relative;
+}
+
+.menu-principal a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: 600;
+}
+
+.menu-principal a:hover {
+    background-color: #ff6600;
+}
+
+/* Submenú oculto por defecto */
+.submenu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #004080;
+    min-width: 220px;
+    flex-direction: column;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Clase que activará JavaScript con mouseover */
+.submenu.mostrar {
+    display: flex !important;
+}
+
+/* Estilos del Slider de Imágenes */
+.contenedor-slider {
+    max-width: 1000px;
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none; /* Ocultas por defecto */
+}
+
+.slide.activo {
+    display: block; /* Solo se ve la imagen activa */
+}
+
+.texto-slider {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0, 51, 102, 0.8);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+.btn-slider {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+}
+
+.btn-slider:hover {
+    background-color: #ff6600;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+.contenido {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Adaptabilidad a dispositivos móviles (Responsive) */
+@media (max-width: 768px) {
+    .menu-principal ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    .submenu {
+        position: static;
+        width: 100%;
+    }
+    .slider {
+        height: 280px;
+    }
+    .barra-superior {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
